@@ -9,53 +9,35 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#home">
+    <a class="brand" href="#home" aria-label="Multiverso della Follia, home">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 56 56" fill="none"><circle cx="28" cy="28" r="23"/><circle cx="28" cy="28" r="19"/><path d="M19 16h18M19 40h18M21 17c0 7 3 8 7 11-4 3-7 5-7 11m14-22c0 7-3 8-7 11 4 3 7 5 7 11M24 35h8M28 2v5m0 42v5M2 28h5m42 0h5"/></svg>
       </span>
       <span><strong>Multiverso</strong><small>DELLA FOLLIA</small></span>
     </a>
-    <nav aria-label="Navigazione principale">
-      <a href="#home">Home</a><a href="#story">La storia</a><a href="#rules">Regole base</a>
+    <nav id="navigation" aria-label="Navigazione principale">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#story" data-nav="story">La storia</a>
+      <a href="#rules" data-nav="rules">Regole base</a>
+      <a href="#profile" data-nav="profile">Ruoli</a>
+      <a href="#display" data-nav="display">Schermo pubblico</a>
     </nav>
+    <a class="access" href="#master">Area Master <span aria-hidden="true">↗</span></a>
   </header>
-  <main>
-    <section class="hero" id="home">
-      <img class="hero-art" src="assets/orologio.svg" alt="">
-      <div class="hero-content">
-        <div class="eyebrow">Speciale Capodanno · 2026–27</div>
-        <h1>Multiverso<br>della Follia<em>L’Ultima Cena</em></h1>
-        <p>Ventitré ospiti. Una tavola fuori dal tempo. Tra brindisi, alleanze e tradimenti, la linea temporale attende il suo verdetto.</p>
-        <div class="actions"><a class="primary" href="#story">Scopri la storia →</a><a class="outline" href="#rules">Regole base</a></div>
-      </div>
-    </section>
-    <section class="page reading" id="story">
-      <div class="eyebrow">Ambientazione</div><h2>La storia</h2>
-      <p class="sub">Multiverso della Follia · L’Ultima Cena</p>
-      <img class="story-cover" src="assets/copertina.webp" alt="Gli ospiti alla tavola del Multiverso">
-      <article class="box prose">
-        <h3>Il Divoratore delle Ere</h3>
-        <p>Le linee temporali stanno collassando. Civiltà intere scompaiono, il passato si riscrive e il futuro smette di esistere. Un’entità ancestrale, il Divoratore delle Ere, si nutre del tempo e vuole consumare ogni universo.</p>
-        <p>Per completare la propria opera ha convocato a una cena straordinaria eroi, sovrani, condottieri, scienziati e creature leggendarie di ogni epoca.</p>
-        <p>Tra gli invitati si nascondono i suoi servitori, gli Araldi della Fine. Possono assumere volti, ricordi e identità altrui. Il loro compito è eliminare gli ospiti senza essere scoperti.</p>
-        <p>Gli invitati dovranno osservare, discutere e riconoscere chi minaccia la linea temporale. Il destino degli universi è nelle mani di chi siede a tavola.</p>
-      </article>
-    </section>
-    <section class="page reading" id="rules">
-      <div class="eyebrow">Guida per i partecipanti</div><h2>Regole base</h2>
-      <p class="sub">Le informazioni essenziali per iniziare.</p>
-      <article class="box prose">
-        <ol>
-          <li><strong>Conosci il tuo ruolo.</strong> Ricevi il ruolo in privato dai Master e conserva per te le informazioni riservate.</li>
-          <li><strong>Osserva e confrontati.</strong> Gli Araldi cercano di eliminare gli invitati senza farsi scoprire. Gli altri devono smascherare il Sovrano e gli Araldi.</li>
-          <li><strong>Segui il Narratore.</strong> I Master annunciano le istruzioni durante la serata.</li>
-          <li><strong>Vota per l’esilio.</strong> Prima votano i vivi. Il Consiglio dell’Oltre esprime poi i propri voti. I 2–3 più votati vanno al ballottaggio finale, riservato ai vivi.</li>
-          <li><strong>Se vieni eliminato.</strong> Continui a partecipare come Consiglio dell’Oltre. Il Consiglio ha un voto di base, due dalla terza morte, tre dalla sesta e quattro dalla nona.</li>
-        </ol>
-        <p>Rispetta sempre i limiti e le preferenze degli altri partecipanti, soprattutto nelle interazioni fisiche.</p>
-      </article>
-    </section>
-  </main>
-  <footer><span>✧ &nbsp; MULTIVERSO DELLA FOLLIA</span><span>Capodanno 2026–27</span></footer>
+  <main id="app"></main>
+  <footer><span>✧ &nbsp; MULTIVERSO DELLA FOLLIA</span><span>Prototipo consultivo · Capodanno 2026–27</span></footer>
+  <dialog id="role-dialog" aria-labelledby="role-dialog-title">
+    <div class="dialog-head">
+      <span id="role-dialog-title"></span>
+      <button id="close-role" aria-label="Chiudi scheda">×</button>
+    </div>
+    <img id="role-dialog-image" alt="">
+    <div class="role-dialog-text" id="role-dialog-text"></div>
+    <div class="role-dialog-actions">
+      <button class="outline" id="previous-role">← Precedente</button>
+      <button class="outline" id="next-role">Successiva →</button>
+    </div>
+  </dialog>
+  <script src="app.js"></script>
 </body>
 </html>

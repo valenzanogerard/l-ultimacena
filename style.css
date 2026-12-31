@@ -68,3 +68,72 @@ nav [hidden]{display:none}
 .full-role-gallery .gallery-card>img{aspect-ratio:1/1;object-fit:contain;background:#e8ddc8}
 .full-role-gallery .gallery-card:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 .role-dialog-text{padding:18px 22px;line-height:1.6;color:var(--ink)}
+
+/* Edizione grafica di Capodanno */
+:root{--bg:#0e1422;--panel:#192335;--ink:#f7ecd5;--muted:#c0bac0;--gold:#e0bb76;--line:rgba(224,187,118,.3);--cyan:#83d6df}
+body{background:radial-gradient(ellipse at 50% 0,#26334b 0,transparent 52%),#0e1422}
+.topbar{height:78px;background:rgba(13,20,34,.97);border-bottom:1px solid var(--line);box-shadow:0 6px 26px #0003;padding-inline:5%}
+.brand{min-width:190px}.brand-mark{width:45px;height:45px;filter:drop-shadow(0 0 7px #d4ae6940)}
+.brand strong{font-family:"Cinzel Decorative",Cinzel,serif;font-size:19px}
+nav{gap:clamp(14px,2.1vw,34px)}nav a{font-size:13px;font-weight:600;letter-spacing:.2px}
+nav a.active:after{height:1px;bottom:15px;box-shadow:0 0 8px #e0bb76}
+.access,.outline,.primary{border-radius:4px}
+.access{background:linear-gradient(145deg,#222c3f,#151e30);font-family:Cinzel,Georgia,serif;font-size:12px}
+.primary{background:linear-gradient(120deg,#f1d69b,#c29a54);border-color:#e4c283;box-shadow:0 4px 20px #0003}
+.ceremony-hero{display:block;min-height:0;padding:clamp(28px,4.2vw,64px) 5% 32px;text-align:center;background:radial-gradient(ellipse at 50% 14%,#303149 0,transparent 48%),linear-gradient(180deg,#141c2c,#111a2b 80%,#101827);overflow:hidden}
+.ceremony-hero:before{background:repeating-radial-gradient(ellipse at 50% 0%,transparent 0 65px,#d4ae6909 66px 67px,transparent 68px 84px);z-index:0;pointer-events:none}
+.ceremony-hero:after{inset:10px;border-color:#d4ae692b}
+.ceremony-hero .hero-content{max-width:1000px;padding:0;margin:0 auto 26px}
+.ceremony-hero .eyebrow{justify-content:center;letter-spacing:3px}
+.ceremony-hero .eyebrow:after{content:'';display:block;width:28px;height:1px;background:var(--gold)}
+.ceremony-hero h1{font-family:"Cinzel Decorative",Cinzel,Georgia,serif;font-size:clamp(34px,4.5vw,70px);letter-spacing:-2px;line-height:1.15;margin:15px 0 11px;color:#faecd0}
+.ceremony-hero h1 em{font-family:Georgia,serif;font-size:clamp(25px,2.7vw,41px);font-weight:400;letter-spacing:-.7px;color:var(--gold);line-height:1.2}
+.ceremony-hero .hero-content p{margin:0 auto;max-width:670px;font-size:clamp(14px,1.3vw,17px);line-height:1.6;color:#ded6c9}
+.ceremony-hero .actions{justify-content:center;margin-top:18px}
+.banquet-frame{position:relative;z-index:2;margin:0 auto;max-width:1320px;padding:6px;border:1px solid #b89459;background:#c7af84;box-shadow:0 10px 35px #0005,0 0 28px #d4ae6918}
+.banquet-frame:before,.banquet-frame:after{content:'✧';position:absolute;top:-11px;color:#ffe1a3;background:#20283a;width:22px;height:22px;line-height:22px;z-index:2;border:1px solid #b89459}
+.banquet-frame:before{left:-10px}.banquet-frame:after{right:-10px}
+.banquet-frame img{display:block;width:100%;height:auto;max-height:350px;object-fit:cover;object-position:center}
+.banquet-frame figcaption{font:600 10px Cinzel,Georgia,serif;letter-spacing:1.6px;color:#3b3024;padding:7px 4px 2px}
+.guide-section{padding-top:32px;padding-bottom:38px}
+.guide-section .section-head{margin-bottom:18px}
+.guide-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.guide-link{position:relative;min-height:120px;padding:18px;background:linear-gradient(145deg,#222c40,#172235);border-color:var(--line);border-radius:5px}
+.guide-link:before{content:'';position:absolute;left:8px;top:8px;right:8px;height:1px;background:linear-gradient(90deg,transparent,#d4ae694d,transparent)}
+.guide-symbol{background:radial-gradient(circle,#3c3540,#1b2435);width:48px;height:48px;font-family:Georgia,serif}
+.guide-link h3{font-size:20px;margin-bottom:4px;color:var(--ink)}
+.guide-link p{line-height:1.45;color:var(--muted)}
+.page{max-width:1400px}.reading{max-width:1050px}
+.page>.eyebrow{margin-bottom:14px}.page h2{color:#f5e5c4}
+.box,.gallery-card,.feature,.display-view{border-radius:6px}
+.prose{background:linear-gradient(140deg,#202a3c,#192234);border-color:var(--line)}
+.story-cover{border-color:#aa8956;box-shadow:0 8px 26px #0004}
+.gallery-card{background:linear-gradient(155deg,#263044,#172132)}
+.full-role-gallery{gap:20px}
+.full-role-gallery .gallery-card>img{background:#e8ddc8;padding:5px}
+.gallery-caption{border-top:1px solid var(--line)}
+.gallery-caption strong{font-size:clamp(16px,1.6vw,23px)}
+#role-dialog{background:#172133;box-shadow:0 18px 70px #0008}
+#role-dialog-title{font:600 19px Cinzel,Georgia,serif}
+#role-dialog-image{max-height:52vh}
+.role-dialog-text{font-size:16px}
+footer{background:#0b111e;border-color:var(--line)}
+@media(max-width:900px){
+  .topbar{height:auto;min-height:70px;padding:8px 4% 0}
+  .brand{min-width:0}.guide-link{padding:14px;gap:10px}.guide-symbol{width:36px;height:36px;font-size:23px}
+}
+@media(max-width:620px){
+  .ceremony-hero{padding:26px 5% 20px}
+  .ceremony-hero .hero-content{margin-bottom:18px}
+  .ceremony-hero .eyebrow{font-size:9px;letter-spacing:1.4px}
+  .ceremony-hero h1{font-size:clamp(26px,7vw,39px);letter-spacing:-1px}
+  .ceremony-hero h1 em{font-size:24px}
+  .banquet-frame{padding:3px}.banquet-frame img{min-height:100px;object-fit:cover}
+  .banquet-frame figcaption{font-size:8px;letter-spacing:.8px}
+  .guide-grid{grid-template-columns:1fr;gap:10px}.guide-link{min-height:82px}
+  .full-role-gallery{gap:10px}
+  nav a.active:after{bottom:7px}
+}
+
+.full-role-gallery .gallery-card>img{aspect-ratio:3/4;object-fit:contain}
+#role-dialog-image{max-height:72vh}
